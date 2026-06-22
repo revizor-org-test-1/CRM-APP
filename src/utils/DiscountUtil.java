@@ -22,3 +22,5 @@ public class DiscountUtil {
 }
 
 // touched to re-run Revizor analysis after the reviewer-filter fix
+
+// webhook test while disconnected (should be ignored)
